@@ -1,0 +1,12 @@
+*.iml
+.gradle/
+.idea/
+build/
+captures/
+externalNativeBuild/
+local.properties
+.cxx/
+*.apk
+*.aab
+*.keystore
+

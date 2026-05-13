@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama Waste Tracker</string>
+    <string name="nearby_channel_id">nearby_alerts</string>
+    <string name="driver_channel_id">driver_tracking</string>
+    <string name="fcm_channel_id">panchayat_messages</string>
+</resources>
